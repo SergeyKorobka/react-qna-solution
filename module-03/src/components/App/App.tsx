@@ -125,7 +125,7 @@ export function App() {
       )}
 
       {/* Toaster потрібен один раз на застосунок. Без нього toast.error нічого не покаже. */}
-      <Toaster theme="dark" />
+      <Toaster theme="light" />
     </div>
   );
 }

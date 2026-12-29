@@ -63,7 +63,7 @@ export function App() {
         </aside>
       </main>
 
-      <Toaster theme="dark" />
+      <Toaster theme="light" />
     </>
   );
 }
